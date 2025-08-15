@@ -1,0 +1,546 @@
+project-folder/
+├── index.html
+├── style.css
+└── /assets/
+    ├── logo.png
+    ├── hero.jpg
+    └── product1.jpg
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>โรงงานแบตเตอรี่พลังงานสะอาด | PACO Energy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">PACO Energy</div>
+    <nav>
+      <a href="#">หน้าแรก</a>
+      <a href="#">เกี่ยวกับเรา</a>
+      <a href="#">สินค้า</a>
+      <a href="#">บริการ</a>
+      <a href="#">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>พลังงานสะอาดเพื่ออนาคต</h1>
+      <p>แบตเตอรี่ Power Bank สำหรับระบบ Solar โดยโรงงานมาตรฐาน</p>
+      <a href="#products" class="btn">ดูสินค้า</a>
+    </div>
+  </section>
+
+  <!-- Product Highlights -->
+  <section id="products" class="products">
+    <h2>สินค้าเด่นของเรา</h2>
+    <div class="product-list">
+      <div class="product-card">
+        <img src="assets/product1.jpg" alt="Power Bank 12KW" />
+        <h3>Power Bank 12KW</h3>
+        <p>แบตเตอรี่ลิเธียมฟอสเฟต สำหรับ Solar System</p>
+        <a href="#" class="btn-secondary">รายละเอียด</a>
+      </div>
+      <div class="product-card">
+        <img src="assets/product2.jpg" alt="แผง Solar Cell 550W" />
+        <h3>แผง Solar Cell 550W</h3>
+        <p>แผงพลังงานแสงอาทิตย์ ประสิทธิภาพสูง</p>
+        <a href="#" class="btn-secondary">รายละเอียด</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="cta">
+    <h2>ต้องการขอใบเสนอราคาหรือคำปรึกษา?</h2>
+    <a href="#" class="btn">ติดต่อเรา</a>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 PACO Energy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Prompt', sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  background: #0a2239;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  align-items: center;
+}
+
+nav a {
+  color: #fff;
+  margin-left: 1rem;
+  text-decoration: none;
+}
+
+.hero {
+  background: url('assets/hero.jpg') no-repeat center center/cover;
+  color: white;
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.btn {
+  background: #28a745;
+  color: #fff;
+  padding: 0.8rem 1.5rem;
+  text-decoration: none;
+  border-radius: 5px;
+  margin-top: 1rem;
+  display: inline-block;
+}
+
+.products {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.product-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 250px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+
+.btn-secondary {
+  display: inline-block;
+  margin-top: 1rem;
+  background: #007bff;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+.cta {
+  background: #0a2239;
+  color: white;
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: white;
+}
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>สินค้า | PACO Energy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">PACO Energy</div>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+      <a href="products.html">สินค้า</a>
+      <a href="services.html">บริการ</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <!-- Page Title -->
+  <section class="page-title">
+    <h1>สินค้าของเรา</h1>
+    <p>แบตเตอรี่พลังงานสะอาด และอุปกรณ์พลังงานแสงอาทิตย์คุณภาพสูง</p>
+  </section>
+
+  <!-- หมวด: Power Bank -->
+  <section class="products">
+    <h2>Power Bank สำหรับ Solar System</h2>
+    <div class="product-list">
+      <div class="product-card">
+        <img src="assets/powerbank-12kw.jpg" alt="Power Bank 12KW" />
+        <h3>Power Bank 12KW</h3>
+        <p>แบตเตอรี่ LiFePO4 ระบบ BMS พร้อมใช้กับ Solar</p>
+        <a href="#" class="btn-secondary">ดูรายละเอียด</a>
+      </div>
+      <div class="product-card">
+        <img src="assets/powerbank-24kw.jpg" alt="Power Bank 24KW" />
+        <h3>Power Bank 24KW</h3>
+        <p>เหมาะสำหรับระบบ Off-grid และสำรองไฟฟ้าขนาดกลาง</p>
+        <a href="#" class="btn-secondary">ดูรายละเอียด</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- หมวด: Solar Cell & อุปกรณ์เสริม -->
+  <section class="products">
+    <h2>อุปกรณ์ Solar Cell เสริม</h2>
+    <div class="product-list">
+      <div class="product-card">
+        <img src="assets/solar-panel.jpg" alt="แผง Solar Cell 550W" />
+        <h3>แผง Solar Cell 550W</h3>
+        <p>แผง Monocrystalline คุณภาพสูง</p>
+        <a href="#" class="btn-secondary">ดูรายละเอียด</a>
+      </div>
+      <div class="product-card">
+        <img src="assets/inverter.jpg" alt="Inverter Hybrid" />
+        <h3>Inverter Hybrid 5KW</h3>
+        <p>รองรับทั้งระบบกริดและออฟกริด</p>
+        <a href="#" class="btn-secondary">ดูรายละเอียด</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 PACO Energy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+.page-title {
+  background: #e0f7fa;
+  padding: 2rem;
+  text-align: center;
+}
+
+.page-title h1 {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+}
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Power Bank 12KW | PACO Energy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">PACO Energy</div>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+      <a href="products.html">สินค้า</a>
+      <a href="services.html">บริการ</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <!-- Product Detail -->
+  <section class="product-detail">
+    <div class="container">
+      <div class="product-image">
+        <img src="assets/powerbank-12kw.jpg" alt="Power Bank 12KW" />
+      </div>
+      <div class="product-info">
+        <h1>Power Bank 12KW (LiFePO4)</h1>
+        <p>แบตเตอรี่ลิเธียมฟอสเฟตขนาด 12 กิโลวัตต์ชั่วโมง สำหรับระบบพลังงานแสงอาทิตย์ หรือเป็นแบตเตอรี่สำรองในระบบบ้านและอุตสาหกรรม</p>
+
+        <h3>คุณสมบัติเด่น:</h3>
+        <ul>
+          <li>ระบบ BMS ป้องกันไฟฟ้าลัดวงจร</li>
+          <li>รองรับแรงดัน 48V</li>
+          <li>ใช้งานได้นานกว่า 3000 รอบ</li>
+          <li>รองรับการเชื่อมต่อกับ Inverter Hybrid</li>
+        </ul>
+
+        <h3>ข้อมูลทางเทคนิค:</h3>
+        <table>
+          <tr><td>ความจุ</td><td>12kWh</td></tr>
+          <tr><td>แรงดัน</td><td>48V</td></tr>
+          <tr><td>ประเภทแบตเตอรี่</td><td>LiFePO4 (ลิเธียมฟอสเฟต)</td></tr>
+          <tr><td>ขนาด</td><td>60 x 40 x 25 cm</td></tr>
+          <tr><td>น้ำหนัก</td><td>55 กก.</td></tr>
+          <tr><td>รับประกัน</td><td>3 ปี</td></tr>
+        </table>
+
+        <a href="contact.html" class="btn">ขอใบเสนอราคา</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 PACO Energy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+.product-detail .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem;
+  background: #fff;
+}
+
+.product-image {
+  flex: 1 1 300px;
+}
+
+.product-image img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.product-info {
+  flex: 2 1 400px;
+}
+
+.product-info h1 {
+  margin-bottom: 1rem;
+}
+
+.product-info ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.product-info table {
+  width: 100%;
+  margin-top: 1rem;
+  border-collapse: collapse;
+}
+
+.product-info table td {
+  border-bottom: 1px solid #ddd;
+  padding: 0.5rem;
+}
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ติดต่อเรา | PACO Energy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">PACO Energy</div>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+      <a href="products.html">สินค้า</a>
+      <a href="services.html">บริการ</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h1>ติดต่อเรา</h1>
+    <div class="contact-container">
+
+      <!-- Contact Info -->
+      <div class="contact-info">
+.contact {
+  padding: 2rem;
+  background: #f4f4f4;
+}
+
+.contact h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: space-between;
+}
+
+.contact-info, .contact-form {
+  flex: 1 1 45%;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.contact-form form input,
+.contact-form form textarea {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.map {
+  margin-top: 2rem;
+}
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>เกี่ยวกับเรา | PACO Energy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">PACO Energy</div>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+      <a href="products.html">สินค้า</a>
+      <a href="services.html">บริการ</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <!-- About Us Section -->
+  <section class="about">
+    <div class="container">
+      <h1>เกี่ยวกับเรา</h1>
+      <p>
+        <strong>PACO Energy</strong> คือผู้ผลิตแบตเตอรี่พลังงานสะอาดชั้นนำในประเทศไทย  
+        เราเชี่ยวชาญด้านการพัฒนาและผลิต Power Bank สำหรับระบบพลังงานแสงอาทิตย์  
+        โดยมุ่งเน้นคุณภาพ ความปลอดภัย และการพัฒนาเทคโนโลยีอย่างยั่งยืน
+      </p>
+
+      <h2>วิสัยทัศน์ของเรา</h2>
+      <p>เป็นผู้นำในอุตสาหกรรมพลังงานสะอาด ที่ช่วยขับเคลื่อนโลกให้ยั่งยืน</p>
+
+      <h2>มาตรฐานโรงงาน</h2>
+      <ul>
+        <li>ผ่านการรับรอง ISO 9001</li>
+        <li>มาตรฐานความปลอดภัยแบตเตอรี่ CE / UN38.3</li>
+        <li>ควบคุมการผลิตโดยวิศวกรผู้เชี่ยวชาญ</li>
+      </ul>
+
+      <h2>ทำไมต้องเลือกเรา</h2>
+      <ul>
+        <li>โรงงานไทย ผลิตจริง ส่งไว</li>
+        <li>รับประกันสินค้าและบริการหลังการขาย</li>
+        <li>สามารถผลิตแบบ OEM/ODM ได้ตามสเปก</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 PACO Energy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>บริการของเรา | PACO Energy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">PACO Energy</div>
+    <nav>
+      <a href="index.html">หน้าแรก</a>
+      <a href="about.html">เกี่ยวกับเรา</a>
+      <a href="products.html">สินค้า</a>
+      <a href="services.html">บริการ</a>
+      <a href="contact.html">ติดต่อ</a>
+    </nav>
+  </header>
+
+  <!-- Services Section -->
+  <section class="services">
+    <div class="container">
+      <h1>บริการของเรา</h1>
+
+      <h2>🔧 ผลิตและออกแบบแบตเตอรี่ OEM</h2>
+      <p>เรารับผลิต Power Bank สำหรับโซลาร์เซลล์ตามสเปกของลูกค้า ทั้งในรูปแบบ OEM และ ODM</p>
+
+      <h2>⚡ ออกแบบระบบพลังงานแสงอาทิตย์</h2>
+      <p>บริการให้คำปรึกษาและออกแบบระบบ Solar สำหรับบ้าน โรงงาน หรือฟาร์มพลังงาน</p>
+
+      <h2>🧰 ติดตั้งระบบและดูแลหลังการขาย</h2>
+      <p>เรามีทีมติดตั้งที่เชี่ยวชาญ และบริการหลังการขายสำหรับระบบพลังงานของคุณ</p>
+
+      <h2>📦 จำหน่ายอุปกรณ์เสริม</h2>
+      <p>แผงโซลาร์เซลล์, Inverter, MPPT, สายไฟ และอุปกรณ์ที่เกี่ยวข้อง พร้อมให้คำแนะนำ</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 PACO Energy. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
+.about, .services {
+  padding: 2rem;
+  background: #ffffff;
+}
+
+.about h1, .services h1 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.about .container, .services .container {
+  max-width: 900px;
+  margin: auto;
+}
+
+.about ul, .services ul {
+  padding-left: 1.5rem;
+  list-style: disc;
+  margin-top: 1rem;
+}
